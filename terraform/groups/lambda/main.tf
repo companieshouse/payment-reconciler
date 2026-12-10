@@ -3,6 +3,17 @@ provider "aws" {
 }
 
 terraform {
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "6.75.0"
+    }
+    vault = {
+      source  = "hashicorp/vault"
+      version = "5.14.0"
+    }
+  }
+
   backend "s3" {
     encrypt = true
   }
