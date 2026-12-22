@@ -21,7 +21,6 @@ provider "aws" {
   region = var.aws_region
 }
 
-
 provider "vault" {
   auth_login {
     path = "auth/userpass/login/${var.vault_username}"
@@ -30,7 +29,6 @@ provider "vault" {
     }
   }
 }
-
 
 data "terraform_remote_state" "network_remote_state" {
   backend = "s3"
